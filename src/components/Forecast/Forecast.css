@@ -1,0 +1,15 @@
+.forecast-box {
+  background-color: #344a6f;
+  opacity: 0.6;
+  color: white;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.forecast-main-box :hover {
+  background-color: rgb(180, 178, 178);
+}

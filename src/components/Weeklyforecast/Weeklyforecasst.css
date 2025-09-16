@@ -1,0 +1,10 @@
+.weekly-main {
+  background-color: #344a6f;
+  color: white;
+  opacity: 0.6;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+.weekly-main:hover {
+  background-color: rgb(180, 178, 178);
+}
